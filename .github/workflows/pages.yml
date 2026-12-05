@@ -9,6 +9,6 @@ permissions:
   id-token: write
 jobs:
   publish:
-    uses: xhc144/xhc144.github.io/.github/workflows/protected-pages.yml@main
+    uses: xhc144/xhc144.github.io/.github/workflows/publish-pages.yml@main
     with:
       publish_directory: .
